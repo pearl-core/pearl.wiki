@@ -2,7 +2,28 @@
 
 ### Store var directory
 
+```
+cp -R ~/.config/pearl/var ~/
+```
+
+Change name of the `default` repo to `local`:
+```
+mv ~/var/default ~/var/local
+```
+
 ### Remove legacy Pearl
 
+```
+pearl remove
+```
+
+This will prompt some questions. Make sure to remove all packages, all pearl hooks and the `$PEARL_HOME` directory (`~/.config/pearl`).
 
 ### Install new Pearl
+
+- Follow the installation procedure for the new Pearl [here](https://github.com/pearl-core/pearl#installation).
+- Copy the `var` directory
+```
+cp -R ~/var ~/.local/share/pearl/
+```
+
