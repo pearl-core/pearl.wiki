@@ -19,6 +19,11 @@ pearl remove
 
 This will prompt some questions. Make sure to remove all packages, all pearl hooks and the `$PEARL_HOME` directory (`~/.config/pearl`).
 
+Remove:
+```
+rm -rf ~/.local/share/pearl
+```
+
 ### Install new Pearl
 
 - Follow the installation procedure for the new Pearl [here](https://github.com/pearl-core/pearl#installation).
