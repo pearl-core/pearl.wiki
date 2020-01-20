@@ -32,3 +32,13 @@ rm -rf ~/.local/share/pearl
 cp -R ~/var ~/.local/share/pearl/
 ```
 
+### Changes to packages
+
+The `install.sh` file has been renamed to `hooks.sh`.
+
+You have to change the name of the file in order to be visible to the newer Pearl.
+You can troubleshoot more by running double verbosity.
+
+```
+pearl -vv emerge mypackage
+```
