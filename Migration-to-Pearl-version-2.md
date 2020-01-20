@@ -19,7 +19,7 @@ pearl remove
 
 This will prompt some questions. Make sure to remove all packages, all pearl hooks and the `$PEARL_HOME` directory (`~/.config/pearl`).
 
-Remove:
+Also, remove the location of the legacy Pearl:
 ```
 rm -rf ~/.local/share/pearl
 ```
