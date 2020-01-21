@@ -1,6 +1,6 @@
 
 
-### Store var directory
+### Backup var directory and legacy pearl directory
 
 ```
 cp -R ~/.config/pearl/var ~/
@@ -10,6 +10,12 @@ Change name of the `default` repo to `local`:
 ```
 mv ~/var/default ~/var/local
 ```
+
+Backup `pearl` directory altogether:
+```
+mv ~/.config/pearl/ ~
+```
+
 
 ### Remove legacy Pearl
 
