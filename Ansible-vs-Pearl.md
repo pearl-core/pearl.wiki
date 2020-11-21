@@ -2,7 +2,7 @@
 
 This [blog](https://www.redhat.com/sysadmin/ansible-configure-vim) explains well how to use Ansible to configure Vim.
 
-This are some of the many points in favor for using Pearl on this specific case (dotfile management):
+These are some of the many points in favor for using Pearl on this specific case (dotfile management):
 
 - No easy way to include interactivity during installation
 - YAML will become very tedious to maintain for more complex configurations
